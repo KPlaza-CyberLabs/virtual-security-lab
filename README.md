@@ -18,6 +18,7 @@ packets to better understand DNS resolution.
 8. Stopped the capture and reviewed the packet details to understand the DNS resolution process.
 
 ## Screenshots
+<img width="1120" height="708" alt="DNS query using wireshark" src="https://github.com/user-attachments/assets/6bfcfda6-2d80-4116-b166-3030007668a1" />
 
 
 ## What I learned
