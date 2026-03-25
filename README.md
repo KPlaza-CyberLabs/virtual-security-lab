@@ -20,7 +20,6 @@ packets to better understand DNS resolution.
 ## Screenshots
 <img width="1120" height="708" alt="DNS query using wireshark" src="https://github.com/user-attachments/assets/6bfcfda6-2d80-4116-b166-3030007668a1" />
 
-
 ## What I learned
 - How DNS resolution works at the packet level.
 - How to filter and anlyze traffic in Wireshark. 
